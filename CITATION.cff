@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite the corresponding paper and the exact tagged artifact version."
+message: "Please cite the corresponding paper and the exact tagged artifact version. See README.md for the separate MIT (code and associated documentation) and CC0-1.0 (data and logs) license scopes."
 title: "Exact certificate for a quadratic logarithmic divisor-gap upper bound"
 authors:
   - family-names: "Matsunami"
     given-names: "H."
-version: "0.2.0-rc"
+version: "0.2.1-rc"
 abstract: "Standalone fixed dyadic proof certificate and offline exact-integer replay for a strict upper bound c2 < 1/4."

@@ -41,10 +41,44 @@ and prior-art survey are separate from the computational verification.
 ## Data, limitations and citation
 
 The original candidate-search generator is not required to reproduce the bound.
-This directory is a candidate **public** verification artifact, but the author
-must still approve the publication licenses, assign the release tag and
-permanent URL, and publish the manuscript and AI disclosure. No external
-mathematical-specialist review or journal peer review has been completed.
+This is version `0.2.1-rc`, a prepublication verification artifact. The
+publication tag, permanent artifact URL, manuscript, and separate manuscript
+license remain to be finalized. No external human mathematical-specialist
+review or formal journal peer review has been completed.
+
+This research and the reproducibility materials were developed with substantial
+AI assistance under human direction, including mathematical exploration,
+proof strategies, certificate generation, verifier implementation, and
+preparation of the manuscript. AI-assisted verification is not a substitute
+for human expert review. The replay verifies the finite computational
+certificate, not the entire analytic argument or its novelty.
+
+## License scope
+
+The following terms apply only to material for which H. Matsunami has the
+rights necessary to grant the stated permissions:
+
+- **MIT**: the verifier (`src/`), replay script (`run_replay.py`), and the
+  associated original repository documentation and configuration files.
+  See [LICENSE](LICENSE).
+- **CC0 1.0 Universal**: the computational certificate, archived result
+  JSON files (`data/`), and replay records (`logs/`). See
+  [LICENSE-CC0-1.0.txt](LICENSE-CC0-1.0.txt) and the
+  [official CC0 legal code](https://creativecommons.org/publicdomain/zero/1.0/legalcode).
+
+The MIT license does not apply to the CC0 material. The license texts
+retain their own status; third-party material and rights not held by the
+licensor are not relicensed. This notice does not assert exclusive copyright
+in mathematical facts, numerical values, or AI-generated material that may
+not be copyrightable.
+
+Please cite the corresponding manuscript and the exact tagged artifact
+version in scholarly work; this request does not add a legal condition to
+CC0 or the MIT license. See [CITATION.cff](CITATION.cff).
+
+The manuscript and technical supplement are not part of this repository.
+Their intended publication license is CC BY 4.0, subject to the author's
+separate publication decision and the terms of the chosen publication platform.
 
 The replay package prepared November 21, 2026 has SHA-256
 `fc887cdc66e19e27afac585503e4cd7a7d9e52e1a33a7f337f45575fa5528e40`.
