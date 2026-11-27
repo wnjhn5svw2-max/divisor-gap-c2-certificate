@@ -1,0 +1,67 @@
+{
+  "elapsed_seconds": 3.0990050000000338,
+  "exact_values": {
+    "A": "5565525599521087701564905/24480747847196240787800064",
+    "B": "1055355009230790003453101/12240373923598120393900032",
+    "U_four_iterations_from_one": "3723911957717446843665903980014131070874897410994968328871490402208065686964028141710727191872352309/14965370767399803773265870959379018322308373603405777064093015115122804384175739088236489672841232384",
+    "U_one_step": "3310440304375938852509003/12240373923598120393900032",
+    "U_recursive": "5565525599521087701564905/22370037828734660780893862"
+  },
+  "finished_utc": "2026-11-20T23:47:32.638705+00:00",
+  "fixed_statistics_checked_by_verifier": {
+    "analytic_cells": 1,
+    "leaves": 1259080,
+    "max_coordinate_depths": [
+      10,
+      9,
+      8,
+      7,
+      7,
+      6
+    ],
+    "max_total_depth": 26,
+    "path_edges": 77187941,
+    "residual_edges": 22185035
+  },
+  "four_iterations_lt_0_249": true,
+  "matched_archived_exact_values": true,
+  "negative_tests": {
+    "bad_endpoint": "REJECT: bad path endpoints",
+    "exact_at_left": "REJECT: unexpected exact cell geometry",
+    "exact_at_root": "REJECT: unexpected exact cell geometry",
+    "header": "REJECT: wrong header",
+    "invalid_split": "REJECT: invalid split",
+    "noncanonical_integer": "REJECT: unsigned decimal token required",
+    "out_of_range": "REJECT: path vertex out of range",
+    "oversized_line": "REJECT: overlong line or input error",
+    "trailing_node": "REJECT: trailing data",
+    "truncated": "REJECT: truncated partition"
+  },
+  "one_step_lt_one_quarter": false,
+  "platform": {
+    "architecture": "x86_64",
+    "compiler_flags": [
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG"
+    ],
+    "compiler_version": "g++ (Debian 14.2.0-19) 14.2.0",
+    "python": "3.12.14",
+    "python_optimized": true,
+    "system": "Linux"
+  },
+  "raw_integration": {
+    "A_numerator": 3205742745324146516101385280,
+    "B_numerator": 1215768970633870083977972352,
+    "common_denominator": 14100910759985034693772836864
+  },
+  "recursive_lt_0_249_and_one_quarter": true,
+  "sha256": {
+    "c2_certificate.txt.gz": "b0793e32865fcc91b479239e8248d6827f70d40b0e74ed71d78e0b246aa4fc09",
+    "matrix_final.json": "a4b6973fdc6fee5f3760b7e570f804e729200f774597cdcd9232b67ba04f633a",
+    "recurrence_final.json": "78304d83a9f2c7e49b7bc70b1b6643e277b3d2f6f0bfa55c91256ad9f8d696db"
+  },
+  "started_utc": "2026-11-20T23:47:29.539778+00:00",
+  "status": "PASS",
+  "uncompressed_payload_bytes": 260691493
+}
