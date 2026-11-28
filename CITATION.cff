@@ -4,5 +4,6 @@ title: "Exact certificate for a quadratic logarithmic divisor-gap upper bound"
 authors:
   - family-names: "Matsunami"
     given-names: "H."
-version: "0.2.1-rc"
+version: "1.0.0"
+repository-code: "https://github.com/wnjhn5svw2-max/divisor-gap-c2-certificate"
 abstract: "Standalone fixed dyadic proof certificate and offline exact-integer replay for a strict upper bound c2 < 1/4."
